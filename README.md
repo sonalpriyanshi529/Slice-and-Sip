@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://sonalpriyanshi529.github.io/Slice-and-Sip/"><img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%20DEMO-Visit%20the%20Website-f97316?style=for-the-badge&labelColor=16130b" alt="Visit the live website" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-16130b?style=for-the-badge&logo=html5&logoColor=f97316" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-16130b?style=for-the-badge&logo=css3&logoColor=f2ca50" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-Vanilla-16130b?style=for-the-badge&logo=javascript&logoColor=f97316" alt="Vanilla JavaScript" />
@@ -17,6 +21,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sonalpriyanshi529.github.io/Slice-and-Sip/">Live Demo</a> &bull;
   <a href="#overview">Overview</a> &bull;
   <a href="#preview">Preview</a> &bull;
   <a href="#features">Features</a> &bull;
@@ -36,6 +41,8 @@ Below the animation sits a full restaurant page with a menu, a chef's special, r
 It is built with plain HTML, CSS and JavaScript, with no framework and no build step. A small Node.js script serves it locally.
 
 > This is a demo website made for portfolio purposes.
+
+> ### 🌐 [**Visit the live website**](https://sonalpriyanshi529.github.io/Slice-and-Sip/)
 
 ---
 
@@ -179,5 +186,5 @@ Slice-and-Sip/
 Made by **Priyanshi Sahu** &mdash; [github.com/sonalpriyanshi529](https://github.com/sonalpriyanshi529).
 
 <p align="center">
-  <sub>🍕 Crafted with sprezzatura &nbsp;&bull;&nbsp; &copy; 2026 Slice &amp; Sip</sub>
+  <sub>🍕 Crafted with sprezzatura &nbsp;&bull;&nbsp; <a href="https://sonalpriyanshi529.github.io/Slice-and-Sip/">Live demo</a> &nbsp;&bull;&nbsp; &copy; 2026 Slice &amp; Sip</sub>
 </p>
